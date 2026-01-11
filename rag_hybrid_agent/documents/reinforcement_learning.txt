@@ -1,0 +1,2 @@
+Reinforcement learning (RL) is a machine learning paradigm where agents learn by interacting with an environment. 
+Popular RL algorithms include Q-learning, Deep Q-Networks (DQN), and policy gradient methods.

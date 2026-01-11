@@ -1,0 +1,2 @@
+Natural language processing (NLP) is a field of AI focused on the interaction between computers and human language. 
+Applications include text classification, sentiment analysis, and language translation.

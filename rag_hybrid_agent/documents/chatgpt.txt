@@ -1,0 +1,2 @@
+ChatGPT is a conversational AI model developed by OpenAI. 
+It can generate human-like text based on prompts and is used in chatbots, content creation, and coding assistance.

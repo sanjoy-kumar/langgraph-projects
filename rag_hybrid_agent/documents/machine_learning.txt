@@ -1,0 +1,2 @@
+Machine learning (ML) is a subset of AI focused on training models to learn from data. 
+Popular ML algorithms include linear regression, decision trees, random forests, and support vector machines.

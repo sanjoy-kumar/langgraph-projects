@@ -1,0 +1,2 @@
+Deep learning is a type of machine learning using neural networks with multiple layers. 
+Applications include image recognition, speech processing, and natural language understanding.

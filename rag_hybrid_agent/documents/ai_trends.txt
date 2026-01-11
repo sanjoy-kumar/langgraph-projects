@@ -1,0 +1,2 @@
+Artificial intelligence (AI) is growing rapidly in areas like natural language processing, computer vision, and reinforcement learning. 
+Large language models (LLMs) like GPT are widely used for chatbots and text generation.

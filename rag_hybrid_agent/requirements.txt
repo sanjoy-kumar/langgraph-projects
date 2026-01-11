@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-openai
+tavily-python
+python-dotenv
+langchain-community 
+faiss-cpu
+langchain-text-splitters 

@@ -1,0 +1,2 @@
+Data science involves extracting insights from structured and unstructured data. 
+It combines statistics, programming, and machine learning to analyze and interpret data.
